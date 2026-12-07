@@ -19,7 +19,14 @@ Override the reviewer with `--with claude|codex|pi` or `--model <name>` (e.g. `-
 ## Install
 
 ```bash
-cargo install --git https://github.com/pnisarg/crosscheck   # or: cargo install --path .
+curl --proto '=https' --tlsv1.2 -LsSf https://github.com/pnisarg/crosscheck/releases/latest/download/crosscheck-installer.sh | sh
+```
+
+Installs to `~/.cargo/bin`. Or build from source: `cargo install --locked --git https://github.com/pnisarg/crosscheck`.
+
+Then:
+
+```bash
 claude mcp add --scope user crosscheck -- crosscheck mcp
 codex mcp add crosscheck -- crosscheck mcp
 ```
